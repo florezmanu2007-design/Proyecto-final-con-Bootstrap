@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#211b25">
+  <meta name="description" content="Aura Studio, peluquería y belleza. Servicios, equipo y reservas.">
+  <title>Aura Studio | Peluquería & Belleza</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#app-main">Saltar al contenido</a>
+
+  <!-- Navegación superior: Bootstrap collapse + vistas controladas por JavaScript. -->
+  <nav class="navbar navbar-expand-lg navbar-dark topbar sticky-top">
+    <div class="container-fluid px-3 px-lg-4">
+      <a class="navbar-brand brand" href="#inicio" data-view-link="inicio" aria-label="Aura Studio, ir al inicio">
+        <span class="brand__mark">a.</span><span>AURA <small>STUDIO</small></span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainMenu"
+        aria-controls="mainMenu" aria-expanded="false" aria-label="Abrir menú de navegación">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainMenu">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+          <li class="nav-item"><a class="nav-link active" href="#inicio" data-view-link="inicio">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="#servicios" data-view-link="servicios">Servicios</a></li>
+          <li class="nav-item"><a class="nav-link" href="#reservar" data-view-link="reservar">Reservar cita</a></li>
+          <li class="nav-item"><a class="nav-link" href="#equipo" data-view-link="equipo">Nuestro equipo</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contacto" data-view-link="contacto">Contacto</a></li>
+          <li class="nav-item ms-lg-2"><a class="btn btn-nav" href="#reservar" data-view-link="reservar">Agenda tu momento <span>↗</span></a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main id="app-main" class="app-shell">
+    <!-- VISTA: INICIO -->
+    <section class="app-view is-active" id="view-inicio" data-view="inicio">
+      <div class="hero container-fluid">
+        <div class="row align-items-center g-4">
+          <div class="col-lg-6 hero__copy">
+            <p class="eyebrow"><span></span> PELO · COLOR · ACTITUD</p>
+            <h1>Tu cabello.<br><em>Tu esencia.</em><br>Tu momento.</h1>
+            <p class="hero__lead">Un espacio para renovarte, consentirte y salir brillando. Creamos looks que hablan de ti.</p>
+            <div class="d-flex flex-wrap gap-3 mt-4">
+              <a href="#reservar" data-view-link="reservar" class="btn btn-primary-aurora">Reserva tu cita <span>↗</span></a>
+              <a href="#servicios" data-view-link="servicios" class="btn btn-outline-aurora">Explorar servicios</a>
+            </div>
+            <div class="hero__note"><div class="avatar-stack"><span>M</span><span>V</span><span>L</span></div><span><b>+1.200 looks</b><br>creados con amor</span><span class="hero__stars">★★★★★</span></div>
+          </div>
+          <div class="col-lg-6">
+            <div class="hero-art" role="img" aria-label="Composición artística de belleza con tonos cálidos y silueta femenina">
+              <div class="hero-art__sun"></div><div class="hero-art__orb"></div>
+              <div class="hero-art__portrait"><div class="portrait__hair"></div><div class="portrait__face"></div><div class="portrait__neck"></div><div class="portrait__body"></div></div>
+              <div class="hero-art__label"><span>01 / 03</span><b>BE YOUR<br>OWN MUSE.</b></div>
+              <div class="hero-art__stamp">AURA<br>✳<br>STUDIO</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <section class="container section-pad">
+        <div class="section-heading"><div><p class="eyebrow">EL ARTE DE CUIDARTE</p><h2>Un cambio que <em>se siente.</em></h2></div><p>Más que una peluquería: un ritual de belleza pensado para ti.</p></div>
+        <div class="row g-3">
+          <div class="col-md-4"><article class="feature-card"><span class="feature-card__number">01</span><div class="feature-card__icon">✳</div><h3>Expertos en color</h3><p>Dimensiones, luces y tonos diseñados para iluminar tu estilo.</p></article></div>
+          <div class="col-md-4"><article class="feature-card feature-card--dark"><span class="feature-card__number">02</span><div class="feature-card__icon">〰</div><h3>Cuidado consciente</h3><p>Tratamientos que devuelven suavidad, fuerza y vida a tu cabello.</p></article></div>
+          <div class="col-md-4"><article class="feature-card"><span class="feature-card__number">03</span><div class="feature-card__icon">♡</div><h3>Tu estilo, tuyo</h3><p>Escuchamos lo que quieres y lo convertimos en un look auténtico.</p></article></div>
+        </div>
+      </section>
+      <section class="home-cta container">
+        <div><p class="eyebrow">HAZ ESPACIO PARA TI</p><h2>Un buen día de cabello<br>empieza <em>con una cita.</em></h2></div>
+        <a href="#reservar" data-view-link="reservar" class="btn btn-light-aurora">Quiero reservar ↗</a>
+      </section>
+    </section>
+
+    <!-- VISTA: SERVICIOS -->
+    <section class="app-view container section-pad" id="view-servicios" data-view="servicios" hidden>
+      <div class="page-intro"><p class="eyebrow">LO QUE HACEMOS</p><h1>Pequeños rituales,<br><em>grandes cambios.</em></h1><p>Encuentra ese servicio que tu cabello estaba esperando.</p></div>
+      <div class="row g-4 service-grid">
+        <div class="col-md-6 col-xl-4"><article class="service-card"><div class="service-card__visual service-card__visual--cut"><span>✂</span><small>01 / CORTE</small></div><div class="service-card__body"><div class="d-flex justify-content-between"><h3>Corte & styling</h3><b>Desde $45.000</b></div><p>Un corte personalizado y un acabado que se adapta a tu ritmo.</p><a href="#reservar" data-view-link="reservar">Reservar servicio ↗</a></div></article></div>
+        <div class="col-md-6 col-xl-4"><article class="service-card"><div class="service-card__visual service-card__visual--color"><span>✺</span><small>02 / COLOR</small></div><div class="service-card__body"><div class="d-flex justify-content-between"><h3>Color & balayage</h3><b>Desde $180.000</b></div><p>Dimensión, brillo y tonos creados especialmente para ti.</p><a href="#reservar" data-view-link="reservar">Reservar servicio ↗</a></div></article></div>
+        <div class="col-md-6 col-xl-4"><article class="service-card"><div class="service-card__visual service-card__visual--care"><span>❋</span><small>03 / TRATAMIENTOS</small></div><div class="service-card__body"><div class="d-flex justify-content-between"><h3>Ritual capilar</h3><b>Desde $95.000</b></div><p>Hidratación profunda y reparación para recuperar la vitalidad.</p><a href="#reservar" data-view-link="reservar">Reservar servicio ↗</a></div></article></div>
+        <div class="col-md-6 col-xl-4"><article class="service-card"><div class="service-card__visual service-card__visual--brush"><span>◌</span><small>04 / PEINADO</small></div><div class="service-card__body"><div class="d-flex justify-content-between"><h3>Peinados</h3><b>Desde $60.000</b></div><p>Ondas, recogidos y looks especiales para tus grandes momentos.</p><a href="#reservar" data-view-link="reservar">Reservar servicio ↗</a></div></article></div>
+        <div class="col-md-6 col-xl-4"><article class="service-card"><div class="service-card__visual service-card__visual--nails"><span>♡</span><small>05 / MANICURE</small></div><div class="service-card__body"><div class="d-flex justify-content-between"><h3>Manicure</h3><b>Desde $35.000</b></div><p>Detalles delicados para completar tu experiencia de belleza.</p><a href="#reservar" data-view-link="reservar">Reservar servicio ↗</a></div></article></div>
+        <div class="col-md-6 col-xl-4"><article class="service-card service-card--custom"><div class="custom-star">✳</div><p class="eyebrow">¿ALGO DIFERENTE?</p><h3>Diseñemos tu<br><em>próximo look.</em></h3><a href="#contacto" data-view-link="contacto">Hablemos ↗</a></article></div>
+      </div>
+    </section>
+
+    <!-- VISTA: RESERVAS -->
+    <section class="app-view container section-pad" id="view-reservar" data-view="reservar" hidden>
+      <div class="page-intro"><p class="eyebrow">TU MOMENTO AURA</p><h1>Reserva tu <em>cita.</em></h1><p>Déjanos tus datos y nos pondremos en contacto para confirmar tu horario.</p></div>
+      <div class="booking-layout row g-4">
+        <div class="col-lg-7"><form id="bookingForm" class="booking-form needs-validation" novalidate>
+          <div class="form-section-title"><span>01</span><div><h2>Cuéntanos de ti</h2><p>¿A quién esperamos?</p></div></div>
+          <div class="row g-3">
+            <div class="col-md-6"><label for="clientName" class="form-label">Nombre completo</label><input class="form-control" id="clientName" name="name" placeholder="Tu nombre" required minlength="3"><div class="invalid-feedback">Escribe tu nombre (mínimo 3 caracteres).</div></div>
+            <div class="col-md-6"><label for="clientPhone" class="form-label">Celular</label><input class="form-control" id="clientPhone" name="phone" type="tel" placeholder="300 000 0000" required pattern="[0-9+\s-]{7,15}"><div class="invalid-feedback">Ingresa un número de contacto válido.</div></div>
+            <div class="col-md-6"><label for="clientEmail" class="form-label">Correo electrónico</label><input class="form-control" id="clientEmail" name="email" type="email" placeholder="tu@correo.com" required><div class="invalid-feedback">Ingresa un correo válido.</div></div>
+            <div class="col-md-6"><label for="serviceSelect" class="form-label">Servicio que deseas</label><select class="form-select" id="serviceSelect" required><option value="">Selecciona un servicio</option><option>Corte & styling</option><option>Color & balayage</option><option>Ritual capilar</option><option>Peinados</option><option>Manicure</option><option>Asesoría de look</option></select><div class="invalid-feedback">Selecciona un servicio.</div></div>
+            <div class="col-md-6"><label for="appointmentDate" class="form-label">Fecha preferida</label><input class="form-control" id="appointmentDate" type="date" required><div class="invalid-feedback">Selecciona una fecha.</div></div>
+            <div class="col-md-6"><label for="appointmentTime" class="form-label">Hora preferida</label><select class="form-select" id="appointmentTime" required><option value="">Elige una hora</option><option>09:00 a. m.</option><option>10:30 a. m.</option><option>12:00 p. m.</option><option>02:00 p. m.</option><option>03:30 p. m.</option><option>05:00 p. m.</option></select><div class="invalid-feedback">Selecciona una hora.</div></div>
+            <div class="col-12"><label for="bookingNotes" class="form-label">¿Algo más que debamos saber? <span class="optional">(opcional)</span></label><textarea class="form-control" id="bookingNotes" rows="3" placeholder="Cuéntanos qué tienes en mente..."></textarea></div>
+          </div>
+          <button class="btn btn-primary-aurora w-100 mt-4" type="submit"><span class="button-label">Solicitar mi cita ↗</span><span class="spinner-border spinner-border-sm d-none" role="status" aria-hidden="true"></span></button>
+          <div id="bookingMessage" class="alert mt-3 d-none" role="status" aria-live="polite"></div>
+        </form></div>
+        <aside class="col-lg-5"><div class="booking-aside"><p class="eyebrow">UNA PAUSA PARA TI</p><div class="booking-aside__flower">✳</div><h2>Te mereces<br><em>sentirte increíble.</em></h2><p>Estamos listas para recibirte con un café, buena música y mucho amor por los detalles.</p><hr><div class="aside-detail"><span>⌖</span><div><b>Encuéntranos</b><small>Medellín, Colombia</small></div></div><div class="aside-detail"><span>◷</span><div><b>Horario</b><small>Lun – Sáb · 9:00 a. m. – 6:00 p. m.</small></div></div><div class="aside-detail"><span>♡</span><div><b>Atención personalizada</b><small>Con cita previa</small></div></div></div></aside>
+      </div>
+    </section>
+
+    <!-- VISTA: EQUIPO -->
+    <section class="app-view container section-pad" id="view-equipo" data-view="equipo" hidden>
+      <div class="page-intro"><p class="eyebrow">MANOS QUE CREAN</p><h1>Personas, talento<br><em>y mucha pasión.</em></h1><p>Un equipo que ama transformar ideas en looks memorables.</p></div>
+      <div class="row g-4 team-grid">
+        <div class="col-sm-6 col-lg-4"><article class="team-card"><div class="team-photo team-photo--one"><span>MC</span></div><h3>Mariana Cruz</h3><p>Directora creativa · Colorista</p><small>Especialista en rubios y balayage.</small></article></div>
+        <div class="col-sm-6 col-lg-4"><article class="team-card"><div class="team-photo team-photo--two"><span>VL</span></div><h3>Valentina López</h3><p>Stylist · Corte & forma</p><small>Convierte cada corte en una declaración.</small></article></div>
+        <div class="col-sm-6 col-lg-4"><article class="team-card"><div class="team-photo team-photo--three"><span>LS</span></div><h3>Lucía Salazar</h3><p>Especialista en cuidado</p><small>Fanática de los rituales capilares.</small></article></div>
+      </div>
+      <div class="team-quote"><span>“</span><p>La belleza no es cambiar quién eres,<br>es dejar que se vea lo mejor de ti.</p><small>— FILOSOFÍA AURA</small></div>
+    </section>
+
+    <!-- VISTA: CONTACTO -->
+    <section class="app-view container section-pad" id="view-contacto" data-view="contacto" hidden>
+      <div class="page-intro"><p class="eyebrow">ESTAMOS CERCA</p><h1>Hablemos de <em>tu próximo look.</em></h1><p>¿Tienes preguntas? Nos encantará leerte.</p></div>
+      <div class="row g-4">
+        <div class="col-lg-5"><div class="contact-card"><h2>Ven a visitarnos.</h2><p>Tu nuevo lugar favorito te está esperando.</p><div class="contact-line"><span>⌖</span><div><b>Dirección</b><small>Medellín, Antioquia, Colombia</small></div></div><div class="contact-line"><span>☎</span><div><b>Teléfono</b><small>+57 300 123 4567</small></div></div><div class="contact-line"><span>✉</span><div><b>Correo</b><small>hola@aurastudio.co</small></div></div><div class="contact-line"><span>◷</span><div><b>Horario</b><small>Lunes a sábado · 9:00 a. m. – 6:00 p. m.</small></div></div><a class="btn btn-primary-aurora mt-4" href="#reservar" data-view-link="reservar">Agenda una cita ↗</a></div></div>
+        <div class="col-lg-7"><div class="map-card"><div class="map-card__pattern"><div class="map-road map-road--one"></div><div class="map-road map-road--two"></div><div class="map-road map-road--three"></div><div class="map-pin">✳</div><div class="map-label">AURA STUDIO<br><small>Medellín · Colombia</small></div></div><p class="map-caption">Una ubicación de referencia para la maqueta. Actualiza este espacio con la dirección exacta de tu peluquería.</p></div></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="container d-flex flex-column flex-md-row justify-content-between gap-2"><span class="brand footer__brand"><span class="brand__mark">a.</span> AURA STUDIO</span><span>Un espacio para volver a ti. <span class="footer__heart">♥</span></span><span>© <span id="year"></span> Aura Studio</span></div></footer>
+
+  <!-- Navegación inferior: se sincroniza con el menú superior. -->
+  <nav class="bottom-nav" aria-label="Navegación inferior">
+    <a href="#inicio" data-view-link="inicio" class="bottom-nav__item active"><span>⌂</span><small>Inicio</small></a>
+    <a href="#servicios" data-view-link="servicios" class="bottom-nav__item"><span>✂</span><small>Servicios</small></a>
+    <a href="#reservar" data-view-link="reservar" class="bottom-nav__item bottom-nav__item--book"><span>＋</span><small>Reservar</small></a>
+    <a href="#equipo" data-view-link="equipo" class="bottom-nav__item"><span>♙</span><small>Equipo</small></a>
+    <a href="#contacto" data-view-link="contacto" class="bottom-nav__item"><span>•••</span><small>Contacto</small></a>
+  </nav>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cafe Aroma | El aroma que despierta tus sentidos</title>
+  <!-- Play CDN de Tailwind CSS v4 (Cap. 3 de la guía) -->
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <!-- Personalización con @theme (Cap. 3.1 y Cap. 12 de la guía) -->
+  <style type="text/tailwindcss">
+    @theme {
+      --color-cafe-oscuro: #2b1810;
+      --color-crema: #f7efe5;
+      --color-naranja: #e67e22;
+      --color-naranja-hover: #d35400;
+    }
+  </style>
+</head>
+<body class="min-h-screen bg-white text-cafe-oscuro">
+
+  <!-- Barra de navegación (Cap. 9.1 Flexbox & Cap. 7.1 max-w-* mx-auto px-*) -->
+  <header class="bg-white border-b border-gray-200">
+    <nav class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
+      <!-- Logo -->
+      <a href="#" class="flex items-center gap-2 text-xl font-bold text-cafe-oscuro">
+        <span class="text-2xl">&#9749;</span>
+        <span>Cafe Aroma</span>
+      </a>
+
+      <!-- Enlaces -->
+      <div class="hidden md:flex items-center gap-8">
+        <a href="#inicio" class="text-naranja font-medium border-b-2 border-naranja pb-1">Inicio</a>
+        <a href="#menu" class="text-gray-700 hover:text-naranja font-medium transition-colors">Menu</a>
+        <a href="#nosotros" class="text-gray-700 hover:text-naranja font-medium transition-colors">Nosotros</a>
+        <a href="#contacto" class="text-gray-700 hover:text-naranja font-medium transition-colors">Contacto</a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Sección Hero (Cap. 9.1 Flexbox, Cap. 10.1 Botón & Cap. 11.1 Responsive) -->
+  <section id="inicio" class="bg-crema">
+    <div class="max-w-6xl mx-auto px-6 py-12 md:py-16 flex flex-col md:flex-row items-center justify-between gap-10">
+      <!-- Columna izquierda: Texto y CTA -->
+      <div class="max-w-lg">
+        <h1 class="text-4xl md:text-5xl font-bold text-cafe-oscuro leading-tight">
+          El aroma que despierta tus sentidos
+        </h1>
+        <p class="text-gray-600 mt-4 leading-relaxed">
+          Cada taza está hecha con granos seleccionados y pasión por el buen café. Ven y disfruta la experiencia.
+        </p>
+        <a href="#menu" class="mt-6 inline-block bg-naranja hover:bg-naranja-hover text-white font-medium px-6 py-3 rounded-lg shadow transition-colors focus:outline-2 focus:outline-naranja">
+          Ver nuestro menu
+        </a>
+      </div>
+
+      <!-- Columna derecha: Imagen de taza de café con arte latte -->
+      <div class="w-full md:w-1/2">
+        <img
+          src="https://images.unsplash.com/photo-1541167760496-1628856ab772?w=800"
+          alt="Taza de café latte con arte en espuma"
+          class="w-full h-72 md:h-80 object-cover rounded-2xl shadow-lg"
+        >
+      </div>
+    </div>
+  </section>
+
+  <!-- Sección Productos Destacados (Cap. 9.2 Grid, Cap. 10.2 Tarjeta & Cap. 11.1 Responsive) -->
+  <main id="menu" class="max-w-6xl mx-auto px-6 py-14">
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+
+      <!-- Tarjeta 1: Espresso -->
+      <article class="bg-white border border-gray-200 rounded-2xl shadow-md overflow-hidden">
+        <img
+          src="https://images.unsplash.com/photo-1510591509098-f4fdc6d0ff04?w=600"
+          alt="Taza de café Espresso"
+          class="w-full h-52 object-cover"
+        >
+        <div class="p-5">
+          <h2 class="text-lg font-bold text-cafe-oscuro">Espresso</h2>
+          <p class="text-naranja font-bold mt-1">$1.50</p>
+        </div>
+      </article>
+
+      <!-- Tarjeta 2: Cappuccino -->
+      <article class="bg-white border border-gray-200 rounded-2xl shadow-md overflow-hidden">
+        <img
+          src="https://images.unsplash.com/photo-1572442388796-11668a67e53d?w=600"
+          alt="Taza de Cappuccino con canela"
+          class="w-full h-52 object-cover"
+        >
+        <div class="p-5">
+          <h2 class="text-lg font-bold text-cafe-oscuro">Cappuccino</h2>
+          <p class="text-naranja font-bold mt-1">$2.50</p>
+        </div>
+      </article>
+
+      <!-- Tarjeta 3: Croissant -->
+      <article class="bg-white border border-gray-200 rounded-2xl shadow-md overflow-hidden">
+        <img
+          src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=600"
+          alt="Croissant recién horneado"
+          class="w-full h-52 object-cover"
+        >
+        <div class="p-5">
+          <h2 class="text-lg font-bold text-cafe-oscuro">Croissant</h2>
+          <p class="text-naranja font-bold mt-1">$2.00</p>
+        </div>
+      </article>
+
+    </div>
+  </main>
+
+  <!-- Pie de página (Cap. 8 Bordes, Cap. 9.1 Flexbox & Cap. 9.2 Grid) -->
+  <footer id="contacto" class="bg-cafe-oscuro text-white">
+    <div class="max-w-6xl mx-auto px-6 py-12 grid grid-cols-1 md:grid-cols-3 gap-8">
+      <!-- Columna 1: Marca -->
+      <div>
+        <div class="flex items-center gap-2 text-lg font-bold">
+          <span class="text-xl">&#9749;</span>
+          <span>Cafe Aroma</span>
+        </div>
+        <p class="text-gray-300 text-sm mt-3">
+          El lugar perfecto para los amantes del buen café.
+        </p>
+      </div>
+
+      <!-- Columna 2: Contáctanos -->
+      <div>
+        <h3 class="font-bold text-base">Contáctanos</h3>
+        <ul class="text-gray-300 text-sm mt-3 space-y-2">
+          <li>&#128205; Calle 123, Ciudad de México, México</li>
+          <li>&#128222; +52 55 1234 5678</li>
+          <li>&#9993; hola@cafearoma.com</li>
+        </ul>
+      </div>
+
+      <!-- Columna 3: Síguenos -->
+      <div>
+        <h3 class="font-bold text-base">Síguenos</h3>
+        <div class="flex items-center gap-3 mt-3">
+          <a href="#" aria-label="Facebook" class="w-8 h-8 rounded-full bg-white text-cafe-oscuro font-bold flex items-center justify-center text-sm hover:bg-crema transition-colors">f</a>
+          <a href="#" aria-label="Instagram" class="w-8 h-8 rounded-full bg-white text-cafe-oscuro font-bold flex items-center justify-center text-sm hover:bg-crema transition-colors">ig</a>
+          <a href="#" aria-label="Twitter" class="w-8 h-8 rounded-full bg-white text-cafe-oscuro font-bold flex items-center justify-center text-sm hover:bg-crema transition-colors">t</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Copyright -->
+    <div class="border-t border-gray-700 py-4 text-center text-xs text-gray-400">
+      &copy; 2024 Cafe Aroma. Todos los derechos reservados.
+    </div>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,22 @@
+AURA STUDIO — maqueta web de peluquería
+
+ARCHIVOS
+- index.html: estructura semántica y vistas de la aplicación.
+- css/styles.css: estilos, variables de diseño y responsive.
+- js/main.js: navegación SPA visual y validación de reservas.
+
+CÓMO ABRIR
+1. Extrae el ZIP.
+2. Abre index.html en un navegador moderno.
+3. Se requiere conexión a internet para cargar Bootstrap 5 desde CDN.
+
+PERSONALIZACIÓN
+- Cambia nombre, textos, precios y datos de contacto en index.html.
+- Las imágenes de equipo/hero son composiciones CSS para que la maqueta
+  funcione sin archivos de imagen adicionales.
+- El mapa es una ilustración de referencia, no una ubicación real.
+- El formulario valida y simula una solicitud; no envía datos ni agenda
+  citas reales. Conecta un backend para producción.
+
+TECNOLOGÍAS
+HTML5, CSS3, JavaScript vanilla y Bootstrap 5 vía CDN.
