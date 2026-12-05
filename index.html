@@ -12,7 +12,7 @@
     crossorigin="anonymous"
   >
 </head>
-<body class="min-vh-100 bg-dark text-white d-flex flex-column">
+<body class="min-vh-100 bg-dark text-white d-flex flex-column overflow-x-hidden">
 
   <!-- Barra de navegación -->
   <header class="container py-4">
@@ -67,7 +67,7 @@
     <!-- Sección Hero con buen espacio en blanco -->
     <section id="sobre-mi" class="row align-items-center justify-content-between g-5 py-4 mb-5">
       <!-- Columna izquierda -->
-      <div class="col-12 col-md-7">
+      <div class="col-12 col-md-7 min-w-0">
         <h1 class="display-4 fw-bold text-white lh-sm">
           Hola, soy <br>
           <span class="text-primary">Manuela Castaño</span>
@@ -93,11 +93,11 @@
       </div>
 
       <!-- Columna derecha: Fotografía circular -->
-      <div class="col-12 col-md-5 d-flex justify-content-center">
-        <div
-          class="rounded-circle border border-4 border-primary shadow-lg overflow-hidden bg-body-tertiary"
-          style="width: 17rem; height: 17rem;"
-        >
+        <div class="col-12 col-md-5 d-flex justify-content-center min-w-0">
+          <div
+            class="rounded-circle border border-4 border-primary shadow-lg overflow-hidden bg-body-tertiary mw-100"
+            style="width: min(17rem, 72vw); height: min(17rem, 72vw);"
+          >
           <img
             src="imagenes/imagen 2.jpeg"
             alt="Foto de perfil de Manuela Castaño"
@@ -109,20 +109,20 @@
 
     <!-- Sección Proyectos Destacados (solo 3 tarjetas en una fila limpia) -->
     <section id="proyectos" class="pt-3">
-      <div class="d-flex align-items-center justify-content-between mb-4">
-        <div class="d-flex align-items-center gap-2">
-          <span class="text-primary fs-4">&#128193;</span>
-          <h2 class="h4 fw-bold text-white mb-0">Proyectos destacados</h2>
-        </div>
-        <a href="proyectos.html" class="text-primary text-decoration-none small fw-medium">
-          Ver todos (6) &rarr;
-        </a>
+    <div class="d-flex align-items-center justify-content-between gap-2 mb-4">
+      <div class="d-flex align-items-center gap-2 min-w-0">
+        <span class="text-primary fs-4">&#128193;</span>
+        <h2 class="h4 fw-bold text-white mb-0">Proyectos destacados</h2>
       </div>
+      <a href="proyectos.html" class="text-primary text-decoration-none small fw-medium flex-shrink-0">
+        Ver todos (6) &rarr;
+      </a>
+    </div>
 
       <div class="row g-4">
 
         <!-- Tarjeta 1 -->
-        <div class="col-12 col-md-4">
+        <div class="col-12 col-md-4 min-w-0">
           <article class="card bg-body-tertiary border border-secondary-subtle rounded-4 h-100 overflow-hidden shadow-sm">
             <a
               href="p1/index.html"
@@ -159,7 +159,7 @@
         </div>
 
         <!-- Tarjeta 2 -->
-        <div class="col-12 col-md-4">
+        <div class="col-12 col-md-4 min-w-0">
           <article class="card bg-body-tertiary border border-secondary-subtle rounded-4 h-100 overflow-hidden shadow-sm">
             <a
               href="p2/pagina-1.html"
@@ -196,7 +196,7 @@
         </div>
 
         <!-- Tarjeta 3 -->
-        <div class="col-12 col-md-4">
+        <div class="col-12 col-md-4 min-w-0">
           <article class="card bg-body-tertiary border border-secondary-subtle rounded-4 h-100 overflow-hidden shadow-sm">
             <a
               href="p6/cafe-aroma.html"
